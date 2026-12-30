@@ -46,3 +46,5 @@ button,input,a{-webkit-tap-highlight-color:transparent}button,a{touch-action:man
 
 .breaking-seal{animation:envelope-open 1.25s ease-in-out both}.breaking-seal .envelope-flap{animation:flap-lift 1.15s ease-in-out both}.breaking-seal .wax-seal{animation:seal-break .5s ease-in forwards}.breaking-seal .envelope-dedication{opacity:0;transition:opacity .3s}@keyframes envelope-open{0%{transform:rotate(-4deg);opacity:1}65%{transform:rotate(0) translateY(12px);opacity:1}100%{transform:translateY(70px) scale(.9);opacity:0}}@keyframes flap-lift{0%,20%{transform:rotateX(0)}75%,100%{transform:rotateX(180deg)}}@keyframes seal-break{to{opacity:0;transform:translate(-50%,-10%) scale(1.4)}}
 @media(max-width:650px){.artwork-type h1{font-size:clamp(57px,15.4vw,72px);line-height:.9;margin-top:22px;margin-bottom:12px}.name-ampersand{line-height:1.25}.art-rule{margin-top:14px}.artwork-type>p{margin-top:9px}}
+
+.family-note{font-size:10px;line-height:1.6;color:var(--muted-foreground);text-align:center;margin-top:8px}

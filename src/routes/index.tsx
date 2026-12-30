@@ -28,7 +28,7 @@ function EventDetails({ event }: { event: WeddingEvent }) {
     <div className="event-icon"><EventIcon id={event.id} /></div>
     <div><h3>{event.title}</h3><p>{event.description}</p>
       <div className="event-information">
-        <span>{event.date ?? 'Date to be announced'}{event.time ? ` · ${event.time}` : ''}</span>
+        <span>{event.date ?? 'Date to be announced'}{event.time ? ` · ${event.time}` : ' · Time to be announced'}</span>
         <span><MapPin size={14} aria-hidden="true" />{event.venue ?? 'Venue to be announced'}</span>
         {event.address && <span>{event.address}</span>}
         {event.dressCode && <span>Dress code: {event.dressCode}</span>}
@@ -108,6 +108,7 @@ function Wedding() {
               <button className="primary-button" type="submit" disabled={loading || !hydrated}>{loading ? <><LoaderCircle className="loading-icon" size={16} />Finding your invitation…</> : <>Open my invitation <ArrowRight size={17} strokeWidth={1.4} /></>}</button>
             </form>
             <p className="privacy-note" id="privacy-note"><LockKeyhole size={12} strokeWidth={1.4} />A personal invitation. Only your celebrations.</p>
+            <p className="family-note">Sharing an invitation? Use your family member’s email.</p>
           </div>
           <div className="envelope-preview" aria-hidden="true"><div className="envelope-back"/><div className="envelope-fold"/><div className="envelope-flap"/><span className="wax-seal">m<span>&</span>p</span><span className="envelope-dedication">with love, always</span></div>
           <div className="preview-copy"><span>A little magic awaits inside.</span><button onClick={openPreview} disabled={!hydrated}>Take a peek at the opening <ArrowUpRight size={12} /></button></div>
