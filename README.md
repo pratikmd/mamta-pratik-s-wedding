@@ -1,14 +1,18 @@
-# Welcome to your Lovable project
+# Mamta & Pratik’s Wedding
+
+Build me a website for my wedding. Bride - Mamta and Groom - Pratik
+It should be a single page. Take inspiration from https://www.wooowinvites.com/ 
+We have 3 ceremonies - Mehendi, Ceremony and Party. Not everyone is invited to all three so have a page where the user has to enter their email to see the invite and accordingly details for which function they are invited to. A cool invite opening animation would also be nice.
 
 This project was built with [Lovable](https://lovable.dev).
 
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/6b317b1e-6124-4274-8566-f1d91017d88b).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +24,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
