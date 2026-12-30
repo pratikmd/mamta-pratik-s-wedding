@@ -24,3 +24,5 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+The garden artwork is included at `public/images/wedding-garden.webp` so local development does not require Lovable's asset proxy or preview credentials. Production uses the original CDN asset, with the bundled image as a fallback if it cannot load.

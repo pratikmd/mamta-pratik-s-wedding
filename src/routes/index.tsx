@@ -57,7 +57,10 @@ function Wedding() {
       <section className="welcome-section" aria-labelledby="wedding-title">
         <div className="artwork-wrap">
           <div className="artwork-frame">
-            <img className="garden-art" src={garden.url} alt="A hand-painted garden and pavilion framed by a floral palace arch" fetchPriority="high" />
+            <img className="garden-art" src={import.meta.env.DEV ? '/images/wedding-garden.webp' : garden.url} alt="A hand-painted garden and pavilion framed by a floral palace arch" fetchPriority="high" width={1104} height={1472} onError={event => {
+              const image = event.currentTarget;
+              if (image.getAttribute('src') !== '/images/wedding-garden.webp') image.src = '/images/wedding-garden.webp';
+            }} />
             <div className="artwork-type">
               <span className="eyebrow">TOGETHER IS A BEAUTIFUL PLACE TO BE</span>
               <h1 id="wedding-title"><span>Mamta</span><span className="name-ampersand">&</span><span>Pratik</span></h1>

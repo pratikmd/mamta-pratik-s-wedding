@@ -32,4 +32,4 @@ use the editor.
 ## Project architecture
 - Keep the email entry on the index route and assigned events on /invitation; pass invitations in a root React context so guest emails and event details are not placed in URLs or device storage.
 - Read guest invitations through the exact-email lookup RPC; keep guest and event tables inaccessible to anonymous table queries so visitors cannot enumerate invitations.
-- Keep the artwork in CDN asset pointers and use semantic ivory, burgundy, and sage tokens in the central stylesheet for consistent stationery styling.
+- Keep the original artwork in CDN asset pointers, with a bundled WebP copy for local development and failed CDN requests so exported projects remain portable; use semantic ivory, burgundy, and sage tokens in the central stylesheet for consistent stationery styling.
