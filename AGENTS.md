@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the wedding experience on the index route; in-page sections and an invitation dialog preserve the single-page requirement.
+- Read guest invitations through the exact-email lookup RPC; keep guest and event tables inaccessible to anonymous table queries so visitors cannot enumerate invitations.
+- Keep the artwork in CDN asset pointers and use semantic ivory, burgundy, and sage tokens in the central stylesheet for consistent stationery styling.

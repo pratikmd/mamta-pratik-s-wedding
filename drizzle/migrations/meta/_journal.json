@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798667195621,
+      "tag": "0000_wedding_invitations",
+      "breakpoints": true
+    }
+  ]
+}
