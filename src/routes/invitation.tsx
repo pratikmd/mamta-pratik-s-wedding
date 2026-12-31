@@ -4,6 +4,7 @@ import { ArrowRight, ArrowUpRight, Flower2, Heart, LoaderCircle, MapPin, Navigat
 import { useInvitation } from '@/lib/invitation-context';
 import { directionsUrl } from '@/lib/directions';
 import type { WeddingEvent } from '@/lib/invitation';
+import { EventCountdown } from '@/lib/event-countdown';
 
 export const Route = createFileRoute('/invitation')({
   head: () => ({ meta: [
@@ -25,6 +26,7 @@ function EventDetails({ event, origin }: { event: WeddingEvent; origin: string }
   return <article className="event-detail" aria-label={`${event.title} details`}>
     <div className="event-icon"><Icon aria-hidden="true" /></div>
     <div><h3>{event.title}</h3><p>{event.description}</p>
+      <EventCountdown event={event} />
       <div className="event-information">
         <span>{event.date ?? 'Date to be announced'} · {event.time ?? 'Time to be announced'}</span>
         <span><MapPin size={14} aria-hidden="true" />{event.venue ?? 'Venue to be announced'}</span>

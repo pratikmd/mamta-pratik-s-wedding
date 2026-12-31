@@ -25,4 +25,15 @@ npm i
 npm run dev
 ```
 
-The garden artwork is included at `public/images/wedding-garden.webp` so local development does not require Lovable's asset proxy or preview credentials. Production uses the original CDN asset, with the bundled image as a fallback if it cannot load.
+The garden artwork is served from `public/images/wedding-garden.webp` in every environment, including production, so it does not require Lovable's asset proxy or preview credentials. The original CDN pointer is preserved as source artwork.
+
+## Independent hosting readiness
+
+This is a TanStack Start app with server-rendered routes, not a static-only site. Independent hosting must support its server runtime. See Lovable’s [external deployment guide](https://docs.lovable.dev/tips-tricks/external-deployment-hosting#deploy-a-tanstack-start-app) for manual deployment requirements. No external deployment has been provisioned or verified by this project change.
+
+- Configure `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` at build time for a publicly reachable backend API. Use only the publishable key here, never a private key. The guest lookup calls `lookup_wedding_invite` directly through that API.
+- Hosting the website elsewhere does not move its Lovable Cloud guest records or event assignments. If changing the backend too, preserve the lookup function, records, assignments, and access policies; do not expose guest tables to anonymous queries.
+- Serve the bundled public files and support direct requests to `/invitation` and `/photos`. Use HTTPS for browser location permission.
+- Countdowns use the confirmed California start times in `src/lib/event-clock.ts`, independent of visitor timezone. Photo sharing appears after March 11, 2027 has ended in California.
+- `/photos` deliberately has no upload connection yet. Connect storage and enforce appropriate private upload/access rules before enabling submissions.
+- Before switching traffic, check the artwork, real invited and unknown emails, assigned event filtering, direct-route refreshes, directions, countdowns, and photo sharing on the external host. Local checks are not proof of an external deployment.

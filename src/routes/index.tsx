@@ -4,7 +4,7 @@ import { ArrowRight, ArrowUpRight, ChevronDown, Heart, LoaderCircle, LockKeyhole
 import { supabase } from '@/integrations/supabase/client';
 import { emailSchema, parseInvitation } from '@/lib/invitation';
 import { useInvitation } from '@/lib/invitation-context';
-import garden from '@/assets/wedding-garden.asset.json';
+import { PhotoSharing } from '@/lib/photo-sharing';
 
 export const Route = createFileRoute('/')({
   head: () => ({ meta: [
@@ -57,10 +57,7 @@ function Wedding() {
       <section className="welcome-section" aria-labelledby="wedding-title">
         <div className="artwork-wrap">
           <div className="artwork-frame">
-            <img className="garden-art" src={import.meta.env.DEV ? '/images/wedding-garden.webp' : garden.url} alt="A hand-painted garden and pavilion framed by a floral palace arch" fetchPriority="high" width={1104} height={1472} onError={event => {
-              const image = event.currentTarget;
-              if (image.getAttribute('src') !== '/images/wedding-garden.webp') image.src = '/images/wedding-garden.webp';
-            }} />
+            <img className="garden-art" src="/images/wedding-garden.webp" alt="A hand-painted garden and pavilion framed by a floral palace arch" fetchPriority="high" width={1104} height={1472} />
             <div className="artwork-type">
               <span className="eyebrow">TOGETHER IS A BEAUTIFUL PLACE TO BE</span>
               <h1 id="wedding-title"><span>Mamta</span><span className="name-ampersand">&</span><span>Pratik</span></h1>
@@ -92,6 +89,7 @@ function Wedding() {
           <div className="preview-copy"><span>A little magic awaits inside.</span><span>Enter your email to break the seal.</span></div>
         </div>
       </section>
+      <PhotoSharing />
       <section className="closing-note"><Sparkles size={23} strokeWidth={1} /><p>Of all the things we’ll remember,<br /><em>being surrounded by you will be our favourite.</em></p><span>With love,</span><div>Mamta & Pratik</div></section>
     </main>
     <footer><a className="footer-monogram" href="#home">m & p</a><span>MADE WITH LOVE. SHARED WITH YOU.</span><a href="#home">Back to the beginning <ChevronDown size={13} /></a></footer>

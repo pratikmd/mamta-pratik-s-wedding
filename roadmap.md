@@ -15,3 +15,10 @@
 
 - [x] Move assigned events to a separate invitation page; remove homepage event listing and modal.
 - [x] Add and test directions from an address or permission-based browser location.
+
+- [x] Add and check countdowns for each assigned event.
+- [x] Add and check homepage photo-sharing visibility after March 11, 2027 (California time).
+- [x] Link to an internal photo-upload page that clearly says uploads are not connected.
+- [ ] Connect actual photo uploads to storage when the couple is ready, as requested for later.
+- [x] Review independent-hosting assumptions and remove the artwork’s Lovable asset-proxy dependency.
+- [ ] Verify the app on the external Cloudflare deployment; waits on the user’s hosting setup and live URL.
